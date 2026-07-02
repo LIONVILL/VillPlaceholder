@@ -1,0 +1,5 @@
+# Да-да, lang yml для 3 сообщений.. ООП ёпта)
+
+prefix: "&7[&eVillPlaceholder&7] "
+reload-success: "&aКонфигурация успешно перезагружена!"
+no-permission: "&cУ вас нет прав!"

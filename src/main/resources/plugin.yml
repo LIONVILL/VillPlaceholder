@@ -1,0 +1,17 @@
+name: VillPlaceholder
+description: $description
+prefix: [ VillPlaceholder ]
+version: '${version}'
+
+main: com.villoni.dev.VillPlaceholder
+api-version: '1.21'
+load: STARTUP
+
+authors: [ Villoni (t.me/VilloniQ) ]
+
+commands:
+  vp:
+    description: Главная команда плагина VillPlaceholder.
+    aliases: [villplaceholder]
+    permission: vp.gui
+    permission-message: "У вас нет прав на использование этой команды!"

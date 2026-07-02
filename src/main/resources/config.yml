@@ -1,0 +1,26 @@
+
+placeholders:
+  servername: "&#FFEE00&lS&#FFE200&lE&#FFD500&lR&#FFC900&lV&#FFBC00&lE&#FFB000&lR"
+
+  # Вложенный плейсхолдер
+  welcome_user: "&7Привет, &#00FFCD%player_name%&7! Добро пожаловать."
+
+conditional_placeholders:
+  day_or_night: # %vp_day_or_night%
+    # Если %server_time_HH% меньше 18, берем это значение
+    - condition: "%server_time_HH% < 18"
+      value: "&eСейчас день" # Выводим в плейсхолдер
+
+    # Если прошлое не подошло, проверяем следующее. Если больше или равно 18, но меньше 23
+    - condition: "%server_time_HH% >= 18 && %server_time_HH% < 23"
+      value: "&6Сейчас вечер"
+
+    # Выполняется, если ни 1 из условй сверху не сработало
+    - condition: "else"
+      value: "&9Сейчас ночь"
+
+math_placeholders:
+  # Посчитает, сколько игрок сломал блоков + 100
+  blocks_left: "100 + %statistic_mine_block%"
+  # Доступно: +; -; *; /; (выражение в скобках)
+
